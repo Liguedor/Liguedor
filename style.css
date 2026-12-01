@@ -985,66 +985,138 @@ body {
   }
 }
 
-/* LIGUE D'OR — 4 cartes sportives avec images */
-.sport-card {
-  position: relative;
-  min-height: 190px;
-  isolation: isolate;
-  overflow: hidden;
-  background: #080808;
+
+/* LIGUE D'OR — 4 CARTES SPORTIVES PREMIUM ORDINATEUR */
+@media (min-width: 901px) {
+
+  .sports {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    padding: 24px clamp(20px, 4vw, 58px);
+  }
+
+  .sport-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-width: 0;
+    min-height: 210px;
+    padding: 20px 18px 22px;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid #b88b32;
+    border-radius: 16px;
+    background: #080808;
+    box-shadow: 0 0 12px #d99b2720,
+                inset 0 0 20px #00000055;
+    transition: border-color .3s ease,
+                box-shadow .3s ease,
+                transform .3s ease;
+  }
+
+  .sport-card-image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: saturate(1.12) contrast(1.06);
+    transition: transform .5s ease;
+  }
+
+  .sport-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(
+      circle at 50% 20%,
+      transparent 0%,
+      rgba(0,0,0,.12) 48%,
+      rgba(0,0,0,.55) 100%
+    );
+  }
+
+  .sport-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+      0deg,
+      rgba(0,0,0,.96) 0%,
+      rgba(0,0,0,.76) 38%,
+      rgba(0,0,0,.12) 100%
+    );
+  }
+
+  .sport-card-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-width: 85%;
+    margin-top: auto;
+  }
+
+  .sport-card-content b {
+    color: #ffdc83;
+    font-size: clamp(16px, 1.35vw, 21px);
+    line-height: 1.2;
+    font-weight: 900;
+    letter-spacing: .04em;
+    text-shadow: 0 2px 8px #000;
+  }
+
+  .sport-card-content small {
+    color: #fff;
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 500;
+    text-shadow: 0 2px 6px #000;
+  }
+
+  .sport-card .go {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    z-index: 3;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #ffdc83;
+    border-radius: 50%;
+    background: #080808c9;
+    color: #ffdc83;
+    font-size: 21px;
+    transition: background .3s ease,
+                transform .3s ease;
+  }
+
+  .sport-card:hover {
+    transform: translateY(-4px);
+    border-color: #ffe49a;
+    box-shadow: 0 0 24px #d99b2750,
+                inset 0 0 20px #00000055;
+  }
+
+  .sport-card:hover .sport-card-image {
+    transform: scale(1.07);
+  }
+
+  .sport-card:hover .go {
+    background: linear-gradient(135deg, #ffe49a, #d69a25);
+    color: #100b03;
+    transform: translateX(3px);
+  }
 }
 
-.sport-card-image {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform .4s ease;
-}
-
-.sport-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(
-    0deg,
-    rgba(0,0,0,.95) 0%,
-    rgba(0,0,0,.48) 55%,
-    rgba(0,0,0,.08) 100%
-  );
-}
-
-.sport-card-content {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  position: relative;
-  z-index: 1;
-  margin-top: auto;
-}
-
-.sport-card-content b {
-  color: #ffdc83;
-  font-size: 15px;
-  letter-spacing: .08em;
-}
-
-.sport-card-content small {
-  color: #fff;
-  font-size: 11px;
-}
-
-.sport-card .go {
-  z-index: 2;
-  color: #ffdc83;
-}
-
-.sport-card:hover .sport-card-image {
-  transform: scale(1.06);
-}
 
 @media (max-width: 650px) {
   .sport-card {
