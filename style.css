@@ -986,6 +986,104 @@ body {
 }
 
 
+/* LIGUE D'OR — EN-TÊTE PREMIUM ORDINATEUR */
+@media (min-width: 901px) {
+
+  .topbar {
+    min-height: 88px !important;
+    padding: 10px clamp(20px, 3vw, 46px) !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 24px !important;
+    background: linear-gradient(180deg, #080808, #11100c) !important;
+    border-bottom: 2px solid #c99a3b !important;
+    box-shadow: 0 5px 22px #d99b2720 !important;
+  }
+
+  .brand {
+    flex: 0 0 auto;
+  }
+
+  .brand img {
+    display: block;
+    width: clamp(190px, 18vw, 245px);
+    height: 65px;
+    object-fit: contain;
+  }
+
+  .topbar .menu,
+  .side-menu-head {
+    display: none !important;
+  }
+
+  .topbar nav.side-menu {
+    position: static !important;
+    display: flex !important;
+    flex: 1 1 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: row !important;
+    gap: clamp(7px, 1vw, 16px) !important;
+    width: auto !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+
+  .topbar nav.side-menu a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px !important;
+    padding: 12px 13px !important;
+    border: 1px solid transparent !important;
+    border-radius: 9px !important;
+    color: #f5f0e5 !important;
+    font-size: clamp(11px, 1vw, 14px) !important;
+    font-weight: 750 !important;
+    white-space: nowrap !important;
+    transition: .25s ease !important;
+  }
+
+  .topbar nav.side-menu a span {
+    color: #e8b94f !important;
+    font-size: 19px !important;
+  }
+
+  .topbar nav.side-menu a i {
+    display: none !important;
+  }
+
+  .topbar nav.side-menu a[href="#accueil"] {
+    color: #171006 !important;
+    background: linear-gradient(135deg, #ffe49a, #d69a25) !important;
+    border-color: #ffe49a !important;
+    box-shadow: 0 0 17px #d99b2750 !important;
+  }
+
+  .topbar nav.side-menu a:not([href="#accueil"]):hover {
+    color: #ffdc83 !important;
+    border-color: #8d692b !important;
+    background: #d99b2715 !important;
+  }
+
+  .topbar .navcta {
+    flex: 0 0 auto;
+    padding: 13px 17px !important;
+    font-size: 12px !important;
+    border-radius: 9px !important;
+    white-space: nowrap;
+    box-shadow: 0 0 18px #d99b2740 !important;
+  }
+}
+
 /* LIGUE D'OR — 4 CARTES SPORTIVES PREMIUM ORDINATEUR */
 @media (min-width: 901px) {
 
