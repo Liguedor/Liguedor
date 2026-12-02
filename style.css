@@ -1131,3 +1131,30 @@ body {
     font-size: 10px;
   }
 }
+
+/* LIGUE D'OR — NOUVELLE BANNIÈRE OFFICIELLE ORDINATEUR */
+@media (min-width: 901px) {
+  .hero {
+    display: block;
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 3.2 / 1;
+    padding: 0;
+    overflow: hidden;
+    border-bottom: 2px solid #c99a3b;
+    background:
+      url("./images/banniere-liguedor-ordinateur.png")
+      center center / cover no-repeat;
+  }
+
+  .hero::before,
+  .hero::after {
+    display: none;
+  }
+
+  .hero-copy,
+  .hero-emblem {
+    display: none;
+  }
+}
