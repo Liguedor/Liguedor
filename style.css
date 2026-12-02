@@ -396,7 +396,7 @@ body {
 .topbar .menu {
   width: 48px;
   height: 48px;
-  display: flex;
+  display: none;
   align-items: center;
   justify-content: center;
   border: 1px solid #b88b32;
