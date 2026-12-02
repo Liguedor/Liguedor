@@ -1256,3 +1256,60 @@ body {
     display: none;
   }
 }
+/* LIGUE D'OR — EN-TÊTE PREMIUM FINAL ORDINATEUR */
+@media (min-width: 901px) {
+  .topbar {
+    min-height: 100px !important;
+    padding: 10px 24px !important;
+    gap: 18px !important;
+    background: linear-gradient(180deg, #030303, #100c05) !important;
+    border-bottom: 2px solid #d5a43d !important;
+    box-shadow: 0 5px 25px #d99b2735 !important;
+  }
+
+  .topbar .brand img {
+    width: 260px !important;
+    height: 82px !important;
+    object-fit: contain !important;
+  }
+
+  .topbar nav.side-menu {
+    gap: 8px !important;
+  }
+
+  .topbar nav.side-menu a {
+    min-height: 58px !important;
+    padding: 10px 13px !important;
+    border: 1px solid #493719 !important;
+    border-radius: 10px !important;
+    background: linear-gradient(145deg, #17130b, #050505) !important;
+    font-size: 13px !important;
+    font-weight: 800 !important;
+    box-shadow: inset 0 1px 0 #ffffff12 !important;
+  }
+
+  .topbar nav.side-menu a[href="#accueil"] {
+    background: linear-gradient(135deg, #ffe49a, #d69a25) !important;
+    color: #171006 !important;
+    border-color: #ffe49a !important;
+  }
+
+  .topbar nav.side-menu a span {
+    font-size: 21px !important;
+  }
+
+  .topbar nav.side-menu a:not([href="#accueil"]):hover {
+    border-color: #ffdc83 !important;
+    color: #ffdc83 !important;
+    box-shadow: 0 0 15px #d99b2735 !important;
+  }
+
+  .topbar .navcta {
+    padding: 15px 20px !important;
+    border-radius: 30px !important;
+    font-size: 13px !important;
+    font-weight: 900 !important;
+    white-space: nowrap !important;
+  }
+}
+
