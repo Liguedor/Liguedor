@@ -1503,3 +1503,31 @@ body {
     padding-bottom: 16px !important;
   }
 }
+/* LIGUE D'OR — EMBLÈME SANS CADRE */
+.hero-emblem {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 10px 0 !important;
+  text-align: center;
+}
+
+.hero-emblem .orb {
+  font-size: 88px;
+  margin-bottom: 4px;
+}
+
+.hero-emblem .hero-wordmark {
+  margin-top: 0;
+  font-size: clamp(38px, 5vw, 68px);
+}
+
+.hero-emblem .goldline {
+  width: 75%;
+}
+
+.hero-emblem p {
+  margin-top: 8px;
+  letter-spacing: .2em;
+}
