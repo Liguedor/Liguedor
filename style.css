@@ -1495,3 +1495,11 @@ body {
   background-size: cover !important;
   background-repeat: no-repeat !important;
 }
+/* ACCUEIL — AJUSTEMENT DE LA HAUTEUR SUR ORDINATEUR */
+@media (min-width: 901px) {
+  .hero {
+    min-height: 230px !important;
+    padding-top: 16px !important;
+    padding-bottom: 16px !important;
+  }
+}
