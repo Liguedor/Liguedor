@@ -1258,34 +1258,41 @@ body {
   }
 }
 
+
 /* LIGUE D'OR — EN-TÊTE PREMIUM FINAL ORDINATEUR */
 @media (min-width: 901px) {
   .topbar {
-    min-height: 100px !important;
-    padding: 10px 24px !important;
-    gap: 18px !important;
+    min-height: 110px !important;
+    padding: 8px 18px !important;
+    gap: 12px !important;
     background: linear-gradient(180deg, #030303, #100c05) !important;
     border-bottom: 2px solid #d5a43d !important;
     box-shadow: 0 5px 25px #d99b2735 !important;
   }
 
+  .topbar .brand {
+    flex: 0 0 auto !important;
+  }
+
   .topbar .brand img {
-    width: 260px !important;
-    height: 82px !important;
+    width: 280px !important;
+    height: 88px !important;
     object-fit: contain !important;
   }
 
   .topbar nav.side-menu {
-    gap: 8px !important;
+    flex: 1 1 auto !important;
+    gap: 6px !important;
+    justify-content: center !important;
   }
 
   .topbar nav.side-menu a {
     min-height: 58px !important;
-    padding: 10px 13px !important;
+    padding: 9px 9px !important;
     border: 1px solid #493719 !important;
     border-radius: 10px !important;
     background: linear-gradient(145deg, #17130b, #050505) !important;
-    font-size: 13px !important;
+    font-size: clamp(10px, .9vw, 13px) !important;
     font-weight: 800 !important;
     box-shadow: inset 0 1px 0 #ffffff12 !important;
   }
@@ -1297,7 +1304,7 @@ body {
   }
 
   .topbar nav.side-menu a span {
-    font-size: 21px !important;
+    font-size: 19px !important;
   }
 
   .topbar nav.side-menu a:not([href="#accueil"]):hover {
@@ -1307,9 +1314,10 @@ body {
   }
 
   .topbar .navcta {
-    padding: 15px 20px !important;
+    flex: 0 0 auto !important;
+    padding: 13px 15px !important;
     border-radius: 30px !important;
-    font-size: 13px !important;
+    font-size: 12px !important;
     font-weight: 900 !important;
     white-space: nowrap !important;
   }
