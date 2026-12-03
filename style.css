@@ -1512,29 +1512,3 @@ body {
     min-height: 125px !important;
   }
 }
-/* MENU LIGUE D'OR — IMAGES PLUS VISIBLES */
-@media (min-width: 901px) {
-  .topbar nav.side-menu a.nav-image-item {
-    min-height: 78px !important;
-    padding: 8px 10px !important;
-    gap: 9px !important;
-  }
-
-  .topbar nav.side-menu a.nav-image-item .nav-image-thumb {
-    display: block !important;
-    width: 58px !important;
-    height: 58px !important;
-    min-width: 58px !important;
-    flex: 0 0 58px !important;
-    object-fit: cover !important;
-    border-radius: 9px !important;
-    border: 1px solid #d5a43e !important;
-  }
-
-  .topbar nav.side-menu a.nav-image-item .nav-image-label {
-    flex: 1 !important;
-    background: none !important;
-    padding: 0 !important;
-    color: inherit !important;
-  }
-}
