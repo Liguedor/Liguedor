@@ -1680,7 +1680,7 @@ body {
     right: 4% !important;
     top: 66% !important;
     width: auto !important;
-    transform: translateY(-50%) !important;
+    transform: translate(-100px, -50%) !important;
     text-align: center !important;
     padding: 0 !important;
     border: none !important;
