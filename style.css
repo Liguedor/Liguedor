@@ -1793,3 +1793,62 @@ body {
     text-align: center !important;
   }
 }
+/* LIGUE D'OR — FINITION PREMIUM DES 4 CARTES */
+.sport-card-content b {
+  color: #ffdc83 !important;
+  font-family: Georgia, serif !important;
+  font-size: 19px !important;
+  font-weight: 900 !important;
+  letter-spacing: .09em !important;
+  line-height: 1.25 !important;
+  text-shadow: 0 2px 10px #000, 0 0 12px #d99b2740 !important;
+}
+
+.sport-card-content small {
+  color: #f5eee0 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  line-height: 1.6 !important;
+  letter-spacing: .025em !important;
+  text-shadow: 0 2px 6px #000 !important;
+}
+
+.sport-card .go {
+  width: 40px !important;
+  height: 40px !important;
+  display: grid !important;
+  place-items: center !important;
+  border: 1px solid #ffdc83 !important;
+  border-radius: 50% !important;
+  background: linear-gradient(145deg, #30220b, #080808) !important;
+  color: #ffdc83 !important;
+  font-size: 23px !important;
+  font-weight: 700 !important;
+  box-shadow: 0 0 12px #d99b2740,
+              inset 0 1px 5px #ffffff20 !important;
+  transition: all .3s ease !important;
+}
+
+.sport-card:hover .go {
+  background: linear-gradient(135deg, #ffe49a, #d69a25) !important;
+  color: #100b03 !important;
+  border-color: #fff0bd !important;
+  box-shadow: 0 0 20px #d99b2780 !important;
+  transform: translateX(3px) !important;
+}
+
+@media (max-width: 650px) {
+  .sport-card-content b {
+    font-size: 13px !important;
+  }
+
+  .sport-card-content small {
+    font-size: 10px !important;
+  }
+
+  .sport-card .go {
+    width: 34px !important;
+    height: 34px !important;
+    font-size: 19px !important;
+  }
+}
