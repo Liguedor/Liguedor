@@ -1531,3 +1531,83 @@ body {
   margin-top: 8px;
   letter-spacing: .2em;
 }
+
+/* =========================================
+   LIGUE D'OR — FINITION PREMIUM DE L'ACCUEIL
+   ========================================= */
+
+@media (min-width: 901px) {
+
+  .hero {
+    display: grid !important;
+    grid-template-columns: 48% 52% !important;
+    align-items: center !important;
+    justify-content: stretch !important;
+    min-height: 310px !important;
+    padding: 28px clamp(35px, 6vw, 90px) !important;
+    background-size: cover !important;
+    background-position: center center !important;
+  }
+
+  /* Texte principal à gauche */
+  .hero-copy {
+    width: 100% !important;
+    max-width: 520px !important;
+    text-align: left !important;
+    z-index: 3 !important;
+  }
+
+  .hero-copy .eyebrow {
+    margin-bottom: 5px !important;
+    color: #ffdc83 !important;
+    font-size: 9px !important;
+    font-weight: 800 !important;
+    letter-spacing: .18em !important;
+    line-height: 1.5 !important;
+    text-shadow: 0 2px 8px #000 !important;
+  }
+
+  .hero-copy h1 {
+    margin: 15px 0 12px !important;
+    font-size: clamp(36px, 4vw, 54px) !important;
+    line-height: 1.06 !important;
+    letter-spacing: -.035em !important;
+    font-weight: 900 !important;
+    color: #fffaf0 !important;
+    text-shadow: 0 3px 14px #000 !important;
+  }
+
+  .hero-copy h1 em {
+    color: #ffdc83 !important;
+    font-style: normal !important;
+  }
+
+  .hero-copy .lead {
+    margin-top: 10px !important;
+    color: #f3e8d0 !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    letter-spacing: .13em !important;
+  }
+
+  .hero .actions {
+    margin-top: 22px !important;
+    gap: 12px !important;
+  }
+
+  .hero .actions .btn {
+    min-height: 46px !important;
+    padding: 12px 17px !important;
+    font-size: 11px !important;
+    border-radius: 7px !important;
+  }
+
+  /* La bannière possède déjà la couronne et le logo */
+  .hero-emblem {
+    display: none !important;
+  }
+
+  .hero-orbit {
+    display: none !important;
+  }
+}
