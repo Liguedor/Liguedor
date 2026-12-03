@@ -1503,8 +1503,8 @@ body {
 /* LOGO LIGUE D'OR — AGRANDISSEMENT FINAL ORDINATEUR */
 @media (min-width: 901px) {
   .topbar .brand img {
-    width: 360px !important;
-    height: 100px !important;
+    width: 400px !important;
+    height: 110px !important;
     object-fit: contain !important;
   }
 
