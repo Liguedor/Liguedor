@@ -1230,20 +1230,21 @@ body {
   }
 }
 
-/* LIGUE D'OR — NOUVELLE BANNIÈRE OFFICIELLE ORDINATEUR */
+
+/* LIGUE D'OR — BANNIÈRE 4 JOUEURS SANS MENU EN DOUBLE */
 @media (min-width: 901px) {
   .hero {
     display: block;
     width: 100%;
     min-height: 0;
     height: auto;
-    aspect-ratio: 3.2 / 1;
+    aspect-ratio: 4.4 / 1;
     padding: 0;
     overflow: hidden;
     border-bottom: 2px solid #c99a3b;
     background:
-     url("./images/banniere-premium.png")
-      center center / cover no-repeat;
+      url("./images/banniere-premium.png")
+      center 50% / cover no-repeat;
   }
 
   .hero::before,
@@ -1256,6 +1257,7 @@ body {
     display: none;
   }
 }
+
 /* LIGUE D'OR — EN-TÊTE PREMIUM FINAL ORDINATEUR */
 @media (min-width: 901px) {
   .topbar {
