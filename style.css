@@ -1500,4 +1500,15 @@ body {
     box-shadow: 0 0 22px #e8b94f70 !important;
   }
 }
+/* LOGO LIGUE D'OR — AGRANDISSEMENT FINAL ORDINATEUR */
+@media (min-width: 901px) {
+  .topbar .brand img {
+    width: 360px !important;
+    height: 100px !important;
+    object-fit: contain !important;
+  }
 
+  .topbar {
+    min-height: 125px !important;
+  }
+}
