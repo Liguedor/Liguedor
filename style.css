@@ -1244,7 +1244,7 @@ body {
     border-bottom: 2px solid #c99a3b;
     background:
       url("./images/banniere-premium.png")
-      center 50% / cover no-repeat;
+      center center / contain no-repeat;
   }
 
   .hero::before,
