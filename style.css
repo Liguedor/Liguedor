@@ -1512,3 +1512,29 @@ body {
     min-height: 125px !important;
   }
 }
+/* IMAGE PREMIUM — MENU ACCUEIL */
+.side-menu a.nav-image-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.side-menu a.nav-image-item .nav-image-thumb {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  object-fit: cover;
+  border-radius: 9px;
+  border: 1px solid rgba(212, 175, 55, 0.7);
+}
+
+.side-menu a.nav-image-item .nav-image-label {
+  flex: 1;
+  background: none;
+  padding: 0;
+  color: #f5f0e5;
+}
+
+.side-menu a.nav-image-item i {
+  margin-left: auto;
+}
