@@ -1313,6 +1313,124 @@ body {
     box-shadow: 0 0 15px #d99b2735 !important;
   }
 
+/* ===== LIGUE D'OR : RUBRIQUES ET EN-TÊTE PREMIUM ===== */
+
+@media (min-width: 901px) {
+
+  /* Logo en haut à gauche : plus grand */
+  .topbar .brand img {
+    width: 320px !important;
+    height: 95px !important;
+    object-fit: contain !important;
+  }
+
+  .topbar {
+    gap: 14px !important;
+    min-height: 115px !important;
+  }
+
+  /* Rubriques du menu */
+  .topbar nav.side-menu {
+    gap: 8px !important;
+  }
+
+  .topbar nav.side-menu a {
+    min-height: 64px !important;
+    padding: 10px 12px !important;
+    border: 1px solid #b88a32 !important;
+    border-radius: 12px !important;
+    background: linear-gradient(145deg, #211808, #050505) !important;
+    box-shadow: 0 0 12px #d99b2720 !important;
+    font-size: 13px !important;
+    font-weight: 900 !important;
+  }
+
+  /* Quatre grandes cartes illustrées */
+  .sports {
+    gap: 16px !important;
+    padding: 24px clamp(16px, 4vw, 58px) !important;
+  }
+
+  .sport-card {
+    min-height: 190px !important;
+    padding: 18px !important;
+    justify-content: flex-end !important;
+    border: 2px solid #bd8d32 !important;
+    border-radius: 17px !important;
+    background: #080808 !important;
+    box-shadow: 0 0 18px #d99b2730 !important;
+  }
+
+  .sport-card-image {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    z-index: 0 !important;
+    filter: brightness(.65) !important;
+  }
+
+  .sport-card::before {
+    content: "" !important;
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: inherit !important;
+    background: linear-gradient(
+      to top,
+      rgba(0,0,0,.98),
+      rgba(0,0,0,.35) 65%,
+      rgba(0,0,0,.05)
+    ) !important;
+    z-index: 1 !important;
+  }
+
+  .sport-card-content {
+    position: relative !important;
+    z-index: 2 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 5px !important;
+    padding-right: 22px !important;
+  }
+
+  .sport-card-content b {
+    color: #ffdc83 !important;
+    font-size: 17px !important;
+    font-weight: 900 !important;
+    text-shadow: 0 2px 8px #000 !important;
+  }
+
+  .sport-card-content small {
+    color: white !important;
+    font-size: 12px !important;
+    max-width: 220px !important;
+  }
+
+  .sport-card .go {
+    z-index: 3 !important;
+    right: 15px !important;
+    bottom: 15px !important;
+    width: 34px !important;
+    height: 34px !important;
+    display: grid !important;
+    place-items: center !important;
+    border: 1px solid #ffdc83 !important;
+    border-radius: 50% !important;
+    background: #100c05 !important;
+    color: #ffdc83 !important;
+    font-size: 19px !important;
+  }
+
+  .sport-card:hover {
+    transform: translateY(-4px) !important;
+    border-color: #ffe49a !important;
+    box-shadow: 0 0 25px #d99b2760 !important;
+  }
+}
+
   .topbar .navcta {
     flex: 0 0 auto !important;
     padding: 13px 15px !important;
