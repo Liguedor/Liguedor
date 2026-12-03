@@ -1492,7 +1492,7 @@ body {
     linear-gradient(rgba(0,0,0,.12), rgba(0,0,0,.12)),
     url("./images/accueil-fond-premium.png") !important;
   background-position: center center !important;
-  background-size: cover !important;
+  background-size: 100% 100% !important;
   background-repeat: no-repeat !important;
 }
 /* ACCUEIL — AJUSTEMENT DE LA HAUTEUR SUR ORDINATEUR */
