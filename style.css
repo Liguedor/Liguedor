@@ -1486,3 +1486,12 @@ body {
     min-height: 125px !important;
   }
 }
+/* LIGUE D'OR — NOUVELLE BANNIÈRE D'ACCUEIL */
+.hero {
+  background-image:
+    linear-gradient(rgba(0,0,0,.12), rgba(0,0,0,.12)),
+    url("./images/accueil-fond-premium.png") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
