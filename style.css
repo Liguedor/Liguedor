@@ -1850,3 +1850,68 @@ body {
     font-size: 19px !important;
   }
 }
+/* LIGUE D'OR — TEXTES BLANCS PREMIUM */
+.sport-card-content b {
+  color: #ffffff !important;
+  font-family: Georgia, serif !important;
+  font-size: 16px !important;
+  font-weight: 900 !important;
+  letter-spacing: .08em !important;
+  text-shadow: 0 2px 8px #000,
+               0 0 12px #ffffff35 !important;
+}
+
+.sport-card-content small {
+  color: #ffffff !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+  letter-spacing: .035em !important;
+  text-shadow: 0 2px 7px #000 !important;
+}
+
+@media (max-width: 650px) {
+  .sport-card-content b {
+    font-size: 13px !important;
+  }
+
+  .sport-card-content small {
+    font-size: 10px !important;
+  }
+}
+  /* LIGUE D'OR — MENU ORDINATEUR PLUS COMPACT */
+@media (min-width: 901px) {
+  .topbar {
+    padding: 8px 12px !important;
+    gap: 8px !important;
+  }
+
+  .topbar .brand img {
+    width: 220px !important;
+    height: 75px !important;
+  }
+
+  .topbar nav.side-menu {
+    gap: 5px !important;
+    min-width: 0 !important;
+  }
+
+  .topbar nav.side-menu a {
+    min-height: 50px !important;
+    padding: 7px 8px !important;
+    gap: 5px !important;
+    font-size: 10px !important;
+  }
+
+  .topbar nav.side-menu a span {
+    width: 23px !important;
+    height: 23px !important;
+    font-size: 15px !important;
+  }
+
+  .topbar .navcta {
+    padding: 10px 9px !important;
+    font-size: 10px !important;
+    gap: 5px !important;
+  }
+}
